@@ -4,6 +4,9 @@ date: 2026-12-04T17:55:00Z
 draft: false
 tags: ["small-hours", "education", "spm-chat", "reflections"]
 summary: "Why unhurried, unscheduled hours matter more than exam cramming — and why I'm putting my work under the name Small Hours."
+cover:
+  image: /images/blog/small-hours-day-reclaimed.jpg
+  alt: "The 24-hour day, reclaimed — Small Hours"
 ---
 
 I was lucky to find what I enjoyed when I was young.

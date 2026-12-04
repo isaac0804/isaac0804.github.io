@@ -4,6 +4,10 @@ date: 2026-12-04T18:00:00Z
 draft: false
 tags: ["spm-chat", "ai", "education", "small-hours"]
 summary: "Waking up to a Prime Minister-backed competitor launching in the exact same space as my solo student project — and why I'm not closing the repo."
+cover:
+  image: /images/blog/dorm-vs-national-launch.jpg
+  alt: "Their National Launch vs My Dorm Room Setup"
+  hiddenInSingle: true
 ---
 
 > Chat, am I cooked?
